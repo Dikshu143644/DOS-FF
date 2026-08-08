@@ -1,0 +1,15 @@
+.next/
+node_modules/
+out/
+dist/
+build/
+.env*
+!.env.example
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+artifacts/visual-comparison/*.png
+!artifacts/visual-comparison/homepage-desktop-1650x953.png
+!artifacts/visual-comparison/homepage-mobile-390x844.png
+*.tsbuildinfo

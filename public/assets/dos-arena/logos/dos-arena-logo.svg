@@ -1,0 +1,13 @@
+<svg width="280" height="96" viewBox="0 0 280 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DOS Arena">
+  <rect width="280" height="96" rx="18" fill="none"/>
+  <path d="M17 72L45 16L72 72H58L45 43L31 72H17Z" fill="#0F1115"/>
+  <path d="M31 72L58 16L84 72H70L58 43L44 72H31Z" fill="#B7FF00"/>
+  <path d="M56 16L84 72H68L48 31L56 16Z" fill="#0F1115"/>
+  <path d="M93 28H145C161 28 169 37 166 50C164 64 153 72 137 72H86L93 28ZM110 41L107 59H137C144 59 149 56 150 50C151 44 148 41 140 41H110Z" fill="#0F1115"/>
+  <path d="M178 28H222C238 28 247 37 245 50C242 64 231 72 215 72H171C155 72 147 64 149 50C151 37 162 28 178 28ZM179 41C171 41 166 44 165 50C164 56 168 59 176 59H216C224 59 229 56 230 50C231 44 227 41 219 41H179Z" fill="#0F1115"/>
+  <path d="M257 28H274L260 72H244L257 28Z" fill="#0F1115"/>
+  <path d="M103 19H153L150 28H101L103 19Z" fill="#B7FF00"/>
+  <path d="M184 19H234L232 28H181L184 19Z" fill="#B7FF00"/>
+  <path d="M258 19H276L273 28H255L258 19Z" fill="#B7FF00"/>
+  <text x="94" y="89" fill="#0F1115" font-family="Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="9">ARENA</text>
+</svg>
